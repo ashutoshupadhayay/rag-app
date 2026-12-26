@@ -1,0 +1,41 @@
+
+# Core LangChain Framework
+langchain
+langchain-community
+langchain-classic
+langchain-core
+langchain-text-splitters
+langchain-huggingface
+langchain-chroma
+langchain-groq
+
+chromadb
+sentence-transformers
+transformers
+torch
+
+pypdf
+rank-bm25
+
+# Embeddings and Vector Database
+faiss-cpu
+tiktoken
+
+# Environment Variables
+python-dotenv
+
+#UI
+streamlit
+
+# Data Validation
+pydantic
+
+# HTTP Requests
+requests
+
+# Backend API Framework
+fastapi
+uvicorn[standard]
+
+# File Upload Support
+python-multipart
